@@ -91,7 +91,7 @@ export interface LandingContent {
 export const content: Record<Lang, LandingContent> = {
   en: {
     meta: {
-      title: 'Munadi — Prayer times, offline and private',
+      title: 'Munadi | Prayer times, offline and private',
       description:
         'A simple, beautiful, private prayer-times app that began in Qatar and has since expanded across the Gulf, Egypt, Türkiye, Indonesia and more: offline timings, iqamah, qibla, adhan and widget. No ads or trackers.',
     },
@@ -109,7 +109,7 @@ export const content: Record<Lang, LandingContent> = {
       eyebrow: 'Began in Qatar · now across the Gulf, North Africa and beyond · offline',
       title: 'Prayer times.',
       titleAccent: 'Offline and private.',
-      body: 'Simple and lightweight, beautifully designed, and privacy-focused by default: accurate offline prayer times that began in Qatar and have since expanded across the Gulf, Egypt, Türkiye, Indonesia and more, with iqamah, qibla, adhan and widget—all in one, in Arabic, English and Urdu, with no ads and no trackers.',
+      body: 'Simple and lightweight, beautifully designed, and privacy-focused by default: accurate offline prayer times that began in Qatar and have since expanded across the Gulf, Egypt, Türkiye, Indonesia and more, with iqamah, qibla, adhan and widget all in one. Available in Arabic, English and Urdu, with no ads and no trackers.',
       primary: 'Download for Android',
       secondary: 'See what’s inside',
       badge: 'Private by default',
@@ -126,7 +126,7 @@ export const content: Record<Lang, LandingContent> = {
     features: {
       eyebrow: 'What’s inside',
       title: 'Everything you need. Nothing you don’t.',
-      body: 'A small, deliberate app for the five prayers—and the quiet time around them.',
+      body: 'A small, deliberate app for the five prayers and the quiet time around them.',
       items: [
         {
           icon: 'cloud-off',
@@ -146,12 +146,12 @@ export const content: Record<Lang, LandingContent> = {
         {
           icon: 'compass',
           title: 'Qibla, one permission, no extras',
-          body: 'A gold needle points to Makkah, corrected to true north, using approximate location alone — no extra permissions requested.',
+          body: 'A gold needle points to Makkah, corrected to true north, using approximate location alone, with no extra permissions requested.',
         },
         {
           icon: 'volume',
           title: 'Adhan you choose',
-          body: 'Bundled adhans, short alerts, a beep, silence, or your own audio file — plus a highest-priority mode for phones that delay alarms. Every adhan starts softly and rises to full volume, and on a Wear OS watch it can show as a Live Update you stop from your wrist.',
+          body: 'Bundled adhans, short alerts, a beep, silence, or your own audio file. There is also a highest-priority mode for phones that delay alarms. Every adhan starts softly and rises to full volume, and on a Wear OS watch it can show as a Live Update you stop from your wrist.',
         },
         {
           icon: 'calendar',
@@ -171,7 +171,7 @@ export const content: Record<Lang, LandingContent> = {
         {
           icon: 'widget',
           title: 'A widget that waits',
-          body: 'Next prayer and iqamah on your home screen, with a timeline that shows time passing and the time left to the next prayer, the Hijri date and sizes for every layout. One color for every widget — Dynamic, Munadi, Maroon, Sand, Ocean or Rose.',
+          body: 'Next prayer and iqamah on your home screen, with a timeline that shows time passing and the time left to the next prayer, the Hijri date and sizes for every layout. One color for every widget: Dynamic, Munadi, Maroon, Sand, Ocean or Rose.',
         },
         {
           icon: 'globe',
@@ -188,7 +188,7 @@ export const content: Record<Lang, LandingContent> = {
     qatar: {
       eyebrow: 'Began in Qatar · Now across the Gulf, North Africa and beyond',
       title: 'The timetable is the app.',
-      body: 'In Qatar, Munadi carries the official Qatar Calendar House annual table inside the app, so every time is the published Qatari time—even in airplane mode. In the Gulf and the other supported regions, times are calculated on your phone using each country’s official method. See every supported region on the regions page. Either way, no network is needed.',
+      body: 'In Qatar, Munadi carries the official Qatar Calendar House annual table inside the app, so every time is the published Qatari time, even in airplane mode. In the Gulf and the other supported regions, times are calculated on your phone using each country’s official method. See every supported region on the regions page. Either way, no network is needed.',
       points: [
         'Qatar: the official Qatar Calendar House annual table',
         'The Gulf, Egypt, Türkiye, Indonesia and more: on your phone, with each country’s method',
@@ -206,7 +206,7 @@ export const content: Record<Lang, LandingContent> = {
     bilingual: {
       eyebrow: 'One app · Three languages',
       title: 'English. العربية. اردو. Yours.',
-      body: 'The whole interface is available in Arabic, English and Urdu, with a true right-to-left layout for Arabic and Urdu—not a translation bolted on.',
+      body: 'The whole interface is available in Arabic, English and Urdu, with a true right-to-left layout for Arabic and Urdu, not a translation bolted on.',
       chips: ['العربية', 'English', 'اردو'],
       imageAlt: 'Munadi home screen in Arabic',
     },
@@ -248,7 +248,7 @@ export const content: Record<Lang, LandingContent> = {
   },
   ar: {
     meta: {
-      title: 'منادي — مواقيت الصلاة، دون اتصال وبخصوصية',
+      title: 'منادي | مواقيت الصلاة، دون اتصال وبخصوصية',
       description:
         'تطبيق بسيط وجميل وخاص لمواقيت الصلاة، بدأ في قطر ثم توسّع في الخليج ومصر وتركيا وإندونيسيا ودول أخرى: مواقيت دون اتصال، والإقامة والقبلة والأذان والودجة بالعربية والإنجليزية والأردية. بلا إعلانات أو متتبعات.',
     },
@@ -266,7 +266,7 @@ export const content: Record<Lang, LandingContent> = {
       eyebrow: 'بدأ في قطر · الآن في الخليج وشمال إفريقيا وما بعدها · دون اتصال',
       title: 'مواقيت الصلاة.',
       titleAccent: 'دون اتصال، وبخصوصية.',
-      body: 'بسيط وخفيف، مصمم بعناية، والخصوصية أساسه: مواقيت دقيقة دون اتصال، بدأت في قطر ثم توسّعت في الخليج ومصر وتركيا وإندونيسيا ودول أخرى، مع الإقامة والقبلة والأذان والودجة — كل ذلك في تطبيق واحد، بالعربية والإنجليزية والأردية، بلا إعلانات أو متتبعات.',
+      body: 'بسيط وخفيف، مصمم بعناية، والخصوصية أساسه: مواقيت دقيقة دون اتصال، بدأت في قطر ثم توسّعت في الخليج ومصر وتركيا وإندونيسيا ودول أخرى، مع الإقامة والقبلة والأذان والودجة، كل ذلك في تطبيق واحد، بالعربية والإنجليزية والأردية، بلا إعلانات أو متتبعات.',
       primary: 'حمّل لأندرويد',
       secondary: 'اكتشف التطبيق',
       badge: 'الخصوصية أساس التصميم',
@@ -283,7 +283,7 @@ export const content: Record<Lang, LandingContent> = {
     features: {
       eyebrow: 'داخل التطبيق',
       title: 'كل ما تحتاجه. دون زوائد.',
-      body: 'تطبيق صغير ومتعمّد للصلوات الخمس — وللوقت الهادئ حولها.',
+      body: 'تطبيق صغير ومتعمّد للصلوات الخمس وللوقت الهادئ حولها.',
       items: [
         {
           icon: 'cloud-off',
@@ -303,12 +303,12 @@ export const content: Record<Lang, LandingContent> = {
         {
           icon: 'compass',
           title: 'القبلة بإذن واحد، بلا أذونات إضافية',
-          body: 'إبرة قلم ذهبية تشير إلى مكة، مصححة للشمال الحقيقي، باستخدام موقعك التقريبي فقط — دون طلب أي أذونات إضافية.',
+          body: 'إبرة قلم ذهبية تشير إلى مكة، مصححة للشمال الحقيقي، باستخدام موقعك التقريبي فقط، دون طلب أي أذونات إضافية.',
         },
         {
           icon: 'volume',
           title: 'الأذان الذي تختاره',
-          body: 'أذانات مضمّنة، تنبيهات قصيرة، نغمة، صمت، أو ملفك الصوتي الخاص — مع وضع أعلى أولوية للهواتف التي تؤخر المنبّهات. يبدأ كل أذان بصوت خافت ثم يرتفع إلى الصوت الكامل، ويمكن أن يظهر على ساعة Wear OS كتحديث مباشر توقفه من معصمك.',
+          body: 'أذانات مضمّنة، تنبيهات قصيرة، نغمة، صمت، أو ملفك الصوتي الخاص. وهناك أيضًا وضع أعلى أولوية للهواتف التي تؤخر المنبّهات. يبدأ كل أذان بصوت خافت ثم يرتفع إلى الصوت الكامل، ويمكن أن يظهر على ساعة Wear OS كتحديث مباشر توقفه من معصمك.',
         },
         {
           icon: 'calendar',
@@ -328,7 +328,7 @@ export const content: Record<Lang, LandingContent> = {
         {
           icon: 'widget',
           title: 'ودجة تنتظرك',
-          body: 'الصلاة القادمة والإقامة على شاشتك الرئيسية، مع خط زمني يُظهر مرور الوقت والوقت المتبقي للصلاة القادمة، والتاريخ الهجري وأحجام تناسب كل تخطيط. لون واحد لجميع الودجات — ديناميكي، منادي، عنابي، رملي، محيطي أو وردي.',
+          body: 'الصلاة القادمة والإقامة على شاشتك الرئيسية، مع خط زمني يُظهر مرور الوقت والوقت المتبقي للصلاة القادمة، والتاريخ الهجري وأحجام تناسب كل تخطيط. لون واحد لجميع الودجات: ديناميكي، منادي، عنابي، رملي، محيطي أو وردي.',
         },
         {
           icon: 'globe',
@@ -345,7 +345,7 @@ export const content: Record<Lang, LandingContent> = {
     qatar: {
       eyebrow: 'بدأ في قطر · والآن في الخليج وشمال إفريقيا وما بعدها',
       title: 'الجدول هو التطبيق.',
-      body: 'في قطر لا يخمّن منادي مواقيت الصلاة من موقع الشمس. بل يحمل جدول تقويم قطر الدائم السنوي داخل التطبيق، لتكون كل مواقيت هي المواقيت القطرية المنشورة — حتى في وضع الطيران. الدوحة هي الجدول الأساسي، مع فروق الفجر والمغرب المنشورة لأبو سمرة ودخان والشمال. ثم توسّع منادي إلى الخليج ومناطق أخرى، حيث تُحسب المواقيت على هاتفك بطريقة كل بلد.',
+      body: 'في قطر لا يخمّن منادي مواقيت الصلاة من موقع الشمس. بل يحمل جدول تقويم قطر الدائم السنوي داخل التطبيق، لتكون كل مواقيت هي المواقيت القطرية المنشورة، حتى في وضع الطيران. الدوحة هي الجدول الأساسي، مع فروق الفجر والمغرب المنشورة لأبو سمرة ودخان والشمال. ثم توسّع منادي إلى الخليج ومناطق أخرى، حيث تُحسب المواقيت على هاتفك بطريقة كل بلد.',
       points: [
         'جدول تقويم قطر الدائم السنوي',
         'الدوحة أساسًا، مع فروق أبو سمرة ودخان والشمال',
@@ -364,7 +364,7 @@ export const content: Record<Lang, LandingContent> = {
     bilingual: {
       eyebrow: 'تطبيق واحد · ثلاث لغات',
       title: 'English. العربية. اردو. لك.',
-      body: 'الواجهة كاملة بالعربية والإنجليزية والأردية، باتجاه حقيقي من اليمين إلى اليسار للعربية والأردية — لا ترجمة مُلصقة.',
+      body: 'الواجهة كاملة بالعربية والإنجليزية والأردية، باتجاه حقيقي من اليمين إلى اليسار للعربية والأردية، لا ترجمة مُلصقة.',
       chips: ['العربية', 'English', 'اردو'],
       imageAlt: 'شاشة منادي الرئيسية بالعربية',
     },
