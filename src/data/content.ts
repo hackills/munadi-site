@@ -75,6 +75,12 @@ export interface LandingContent {
     link: string;
     stats: { value: string; label: string }[];
   };
+  support: {
+    eyebrow: string;
+    title: string;
+    body: string;
+    button: string;
+  };
   footer: {
     tagline: string;
     productTitle: string;
@@ -234,6 +240,12 @@ export const content: Record<Lang, LandingContent> = {
         { value: '0', label: 'trackers' },
       ],
     },
+    support: {
+      eyebrow: 'Support the developer',
+      title: 'Free, with no ads.',
+      body: 'If you find Munadi useful, you can support its continued development. Every contribution is voluntary.',
+      button: 'Support on Ko-fi',
+    },
     footer: {
       tagline: 'A simple, private prayer-times app. It began in Qatar.',
       productTitle: 'Product',
@@ -391,6 +403,12 @@ export const content: Record<Lang, LandingContent> = {
         { value: '0', label: 'إعلانات' },
         { value: '0', label: 'متتبعات' },
       ],
+    },
+    support: {
+      eyebrow: 'ادعم المطوّر',
+      title: 'مجاني، وبلا إعلانات.',
+      body: 'إن وجدت منادي مفيدًا، يمكنك دعم استمرار تطويره. كل مساهمة اختيارية.',
+      button: 'ادعم عبر Ko-fi',
     },
     footer: {
       tagline: 'تطبيق مواقيت صلاة بسيط وخاص. بدأ في قطر.',

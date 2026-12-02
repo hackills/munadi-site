@@ -238,6 +238,22 @@ const otherHome = (isAr ? homeLight : homeAr).src;
       </div>
     </div>
   </section>
+
+  <section class="section" id="support">
+    <div class="container">
+      <div class="support-card">
+        <div>
+          <p class="eyebrow">{t.support.eyebrow}</p>
+          <h2 class="section-title">{t.support.title}</h2>
+          <p class="section-body">{t.support.body}</p>
+        </div>
+        <a class="button primary" href="https://ko-fi.com/munadi" rel="noopener">
+          <Icon name="heart" size={17} />
+          {t.support.button}
+        </a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <Footer lang={lang} t={t} home={home} />
