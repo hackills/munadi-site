@@ -48,7 +48,7 @@ const t = content.en;
           <li>
             Precise location is asked for only when you tap “Use precise location” in the qibla map or the Qatar mosque finder. Munadi keeps it on your device.
           </li>
-          <li>The app uses the internet only for the optional maps (the qibla map and the mosque map), and sends no data to us. The qibla map uses Google Maps, which receives the area you view and some usage data (see <a href="#maps">Maps</a>).</li>
+          <li>The app uses the internet only for the optional maps (the qibla map and the mosque map), and sends no data to us. Both maps use Google Maps, which receives the area you view and some usage data (see <a href="#maps">Maps</a>).</li>
         </ul>
 
         <h2>Data the app uses</h2>
@@ -106,14 +106,15 @@ const t = content.en;
         <p>
           The qibla map and the mosque finder’s map are optional and load only when you
           open them. Nothing from either is sent to us. The qibla map’s line to the Kaaba
-          is calculated on your device. If you never open a map, none of this happens.
+          is calculated on your device, and the mosque pins are drawn on your device from
+          the app’s built-in list. If you never open a map, none of this happens.
         </p>
 
-        <h3>Qibla map (Google Maps)</h3>
+        <h3>Google Maps</h3>
         <p>
-          On phones with Google Play services, the qibla map uses Google Maps (the Maps
-          SDK for Android). It shows Google’s map, or satellite photos when you choose
-          Satellite. While it is open, the Google Maps software in the app sends Google:
+          On phones with Google Play services, both maps use Google Maps (the Maps SDK
+          for Android). They show Google’s map, or satellite photos when you choose
+          Satellite. While a map is open, the Google Maps software in the app sends Google:
           the map area you are viewing, your device’s IP address, basic device details
           such as the model and Android version, a pseudonymous identifier Google uses to
           count the map’s users, map interactions such as panning and zooming, and crash
@@ -128,14 +129,11 @@ const t = content.en;
           <a href="https://maps.google.com/help/terms_maps.html" rel="noopener">Google Maps Additional Terms of Service</a>
           and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
         </p>
-        <p>
-          On phones without Google Play services, the qibla map uses OpenFreeMap instead,
-          as described for the mosque map below.
-        </p>
 
-        <h3>Mosque map (OpenFreeMap)</h3>
+        <h3>OpenFreeMap (phones without Google Play services)</h3>
         <p>
-          The mosque finder’s map is drawn inside the app from map tiles requested from
+          On phones without Google Play services, both maps are drawn inside the app from
+          map tiles requested from
           <a href="https://openfreemap.org" rel="noopener">OpenFreeMap</a>, which may
           deliver them through Cloudflare. Like any website you open, that service
           receives your device’s IP address and the map area being requested. At street
@@ -211,8 +209,8 @@ const t = content.en;
         <p>
           We do not sell your data, and nothing is sent to us. Munadi has no accounts and
           no analytics of its own. The only outside services that receive data are the
-          maps you open: Google Maps for the qibla map, and OpenFreeMap for the mosque
-          map, as described under <a href="#maps">Maps</a>. Local data remains until you
+          maps you open: Google Maps, or OpenFreeMap on phones without Google Play
+          services, as described under <a href="#maps">Maps</a>. Local data remains until you
           clear the app’s storage or uninstall it.
         </p>
 
