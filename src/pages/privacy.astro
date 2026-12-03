@@ -31,11 +31,11 @@ const github = 'https://github.com/hackills/munadi-apks';
 
     <div class="container">
       <article class="document">
-        <p class="effective">Effective: 28 November 2026</p>
+        <p class="effective">Effective: 3 December 2026</p>
 
         <p class="note">
           <strong>Installed from Google Play?</strong> The Play build uses the internet
-          only for the optional mosque map and has no in-app updater, so it has its own policy:
+          only for the optional maps and has no in-app updater, so it has its own policy:
           <a href="/privacy/play/">read the Google Play build policy</a>.
         </p>
 
@@ -48,8 +48,7 @@ const github = 'https://github.com/hackills/munadi-apks';
             prayer-time area.
           </li>
           <li>
-            Precise location is asked for only when you tap “Use precise location” in the
-            Qatar mosque finder, and stays on your device.
+            Precise location is asked for only when you tap “Use precise location” in the qibla map or the Qatar mosque finder, and stays on your device.
           </li>
           <li>We do not operate a server that receives your data.</li>
         </ul>
@@ -59,8 +58,7 @@ const github = 'https://github.com/hackills/munadi-apks';
         <h3>Approximate location</h3>
         <p>
           Approximate location is used to calculate the qibla direction and distance,
-          show a place name, and suggest the nearest prayer-time area. These features
-          never ask for precise location. The last approximate location and place are
+          show a place name, and suggest the nearest prayer-time area. The qibla compass, place name and prayer-time area never ask for precise location. The last approximate location and place are
           cached in the app’s private storage so the qibla screen can open quickly.
         </p>
         <p>
@@ -75,16 +73,27 @@ const github = 'https://github.com/hackills/munadi-apks';
           city in any region, and never switches it for you.
         </p>
 
-        <h3>Precise location and the mosque finder (Qatar)</h3>
+        <h3>Precise location</h3>
+        <p>
+          Approximate location is blurred by a kilometre or more. Two optional features
+          can use precise location instead: the qibla map, to put its pin on the spot
+          where you pray, and the mosque finder in Qatar, to tell which mosque is
+          nearest. It is asked for only when you tap “Use precise location”. On
+          Android 17 and later, that allows precise location until you close the app; on
+          earlier versions, Android shows its usual location dialog. You can decline and
+          still use both: drag the qibla map’s pin yourself, or browse and search the
+          mosque directory.
+        </p>
+        <p>
+          The qibla map reads your position only when you tap that button, to move its
+          pin; it is not stored or sent anywhere.
+        </p>
+
+        <h3>Mosque finder (Qatar)</h3>
         <p>
           When Qatar is the selected country, Munadi offers a mosque finder. It lists
           mosques from a directory stored inside the app and sorts them by distance from
-          you. Approximate location is blurred by a kilometre or more, too much to tell
-          which mosque is nearest, so this screen, and only this screen, offers precise
-          location. It is asked for only when you tap “Use precise location”. On
-          Android 17 and later, that allows precise location until you close the app; on
-          earlier versions, Android shows its usual location dialog. You can decline and
-          still browse and search the directory.
+          you.
         </p>
         <p>
           Your position is read only while the mosque finder is open, is compared with
@@ -94,17 +103,18 @@ const github = 'https://github.com/hackills/munadi-apks';
           app does with them is covered by its own policy.
         </p>
 
-        <h3>Mosque map (Qatar)</h3>
+        <h3>Maps</h3>
         <p>
-          The mosque finder can also show a street map. The map is optional and loads
-          only when you choose it. It is drawn inside the app from map tiles requested
-          from <a href="https://openfreemap.org" rel="noopener">OpenFreeMap</a>, which
-          may deliver them through Cloudflare. Like any website you open, that service
-          receives your device’s IP address and the map area being requested, so it can
-          tell roughly which area you are looking at. Munadi does not send your
-          location, any identifier, or anything about you with those requests, and
-          nothing is sent to us. Tiles you have viewed may be kept in the app’s cache
-          on your device. If you never open the map, none of this happens.
+          The qibla map and the mosque finder’s map are optional and load only when you
+          open them. They are drawn inside the app from map tiles requested from
+          <a href="https://openfreemap.org" rel="noopener">OpenFreeMap</a>, which may
+          deliver them through Cloudflare. Like any website you open, that service
+          receives your device’s IP address and the map area being requested. At street
+          level that area is a few streets wide, usually around where you are. Munadi
+          does not send your location, any identifier, or anything about you with those
+          requests, and nothing is sent to us. The qibla map’s line to the Kaaba is
+          calculated on your device. Tiles you have viewed may be kept in the app’s cache
+          on your device. If you never open a map, none of this happens.
         </p>
 
         <h3>Settings and timetable</h3>
@@ -160,11 +170,11 @@ const github = 'https://github.com/hackills/munadi-apks';
         <p>Depending on the features you use, the app may request:</p>
         <ul>
           <li>Approximate location, for qibla and the prayer-time area</li>
-          <li>Precise location, only when you ask for it in the Qatar mosque finder</li>
+          <li>Precise location, only when you ask for it in the qibla map or the Qatar mosque finder</li>
           <li>Notifications, for adhan and update alerts</li>
           <li>Exact alarms, to keep prayer reminders on time</li>
           <li>Battery optimisation exemption, so alarms are not delayed</li>
-          <li>Internet, for optional update checks and the optional mosque map</li>
+          <li>Internet, for optional update checks and the optional maps</li>
           <li>Install unknown apps, for in-app updates</li>
           <li>Foreground media playback and vibration, for the adhan</li>
         </ul>
