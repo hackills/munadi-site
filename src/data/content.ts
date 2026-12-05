@@ -167,7 +167,7 @@ export const content: Record<Lang, LandingContent> = {
         {
           icon: 'pin',
           title: 'Find a mosque in Qatar',
-          body: 'A directory of 1,360 mosques from the Ministry of Awqaf, nearest first, with Friday-prayer and ladies-section filters, favourites and an optional street map. Precise location is asked for on this screen only.',
+          body: 'A directory of 1,360 mosques from the Ministry of Awqaf, nearest first, with Friday-prayer and ladies-section filters, favourites and an optional street map. Precise location is asked for only when you tap “Use precise location”.',
         },
         {
           icon: 'moon',
@@ -232,7 +232,7 @@ export const content: Record<Lang, LandingContent> = {
     privacy: {
       eyebrow: 'Privacy',
       title: 'Your data stays yours.',
-      body: 'No accounts. No ads. We don’t track you. Approximate location is used for the qibla compass, place name and prayer-time area, precise location is asked for only by the Qatar mosque finder, times outside Qatar are calculated on your device, and your settings stay on your device.',
+      body: 'No accounts. No ads. We don’t track you. Approximate location is used for the qibla compass, place name and prayer-time area, precise location is asked for only when you tap “Use precise location” in the qibla map or the Qatar mosque finder, times outside Qatar are calculated on your device, and your settings stay on your device.',
       link: 'Read the privacy policy',
       stats: [
         { value: '0', label: 'accounts' },
@@ -330,7 +330,7 @@ export const content: Record<Lang, LandingContent> = {
         {
           icon: 'pin',
           title: 'ابحث عن مسجد في قطر',
-          body: 'دليل يضم 1,360 مسجدًا من وزارة الأوقاف، الأقرب أولًا، مع مرشحات لصلاة الجمعة ومصلى النساء، والمفضلة، وخريطة شوارع اختيارية. لا يُطلب الموقع الدقيق إلا في هذه الشاشة.',
+          body: 'دليل يضم 1,360 مسجدًا من وزارة الأوقاف، الأقرب أولًا، مع مرشحات لصلاة الجمعة ومصلى النساء، والمفضلة، وخريطة شوارع اختيارية. لا يُطلب الموقع الدقيق إلا عند الضغط على «استخدام الموقع الدقيق».',
         },
         {
           icon: 'moon',
@@ -396,7 +396,7 @@ export const content: Record<Lang, LandingContent> = {
     privacy: {
       eyebrow: 'الخصوصية',
       title: 'بياناتك تبقى لك.',
-      body: 'لا حسابات. لا إعلانات. لا نتتبعك. يُستخدم الموقع التقريبي لبوصلة القبلة واسم المكان ومنطقة مواقيت الصلاة، ولا يُطلب الموقع الدقيق إلا في باحث المساجد بقطر، وتُحسب المواقيت خارج قطر على جهازك، وتبقى إعداداتك على جهازك.',
+      body: 'لا حسابات. لا إعلانات. لا نتتبعك. يُستخدم الموقع التقريبي لبوصلة القبلة واسم المكان ومنطقة مواقيت الصلاة، ولا يُطلب الموقع الدقيق إلا عند الضغط على «استخدام الموقع الدقيق» في خريطة القبلة أو باحث المساجد بقطر، وتُحسب المواقيت خارج قطر على جهازك، وتبقى إعداداتك على جهازك.',
       link: 'اقرأ سياسة الخصوصية',
       stats: [
         { value: '0', label: 'حسابات' },
