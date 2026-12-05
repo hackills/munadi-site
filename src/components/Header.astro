@@ -13,7 +13,7 @@ interface Props {
 const { lang, t, home, alternatePath, showDownload = true } = Astro.props;
 const privacyPath = lang === 'ar' ? '/ar/privacy/' : '/privacy/';
 const releases = 'https://github.com/hackills/munadi-apks/releases';
-const latest = 'https://github.com/hackills/munadi-apks/releases/latest';
+const downloadSection = `${home}#download`;
 ---
 
 <header class="site-header">
@@ -47,7 +47,7 @@ const latest = 'https://github.com/hackills/munadi-apks/releases/latest';
         {t.nav.otherLang}
       </a>
       {showDownload && (
-        <a class="button primary small" href={latest} rel="noopener">
+        <a class="button primary small" href={downloadSection}>
           <Icon name="download" size={15} />
           {t.nav.download}
         </a>
@@ -63,7 +63,7 @@ const latest = 'https://github.com/hackills/munadi-apks/releases/latest';
         <a href={privacyPath}>{t.nav.privacy}</a>
         <a href="/licenses/">{t.nav.licenses}</a>
         <a href={releases} rel="noopener">{t.nav.releases}</a>
-        {showDownload && <a href={latest} rel="noopener">{t.nav.download}</a>}
+        {showDownload && <a href={downloadSection}>{t.nav.download}</a>}
       </div>
     </details>
   </div>

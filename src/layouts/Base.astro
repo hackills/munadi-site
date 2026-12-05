@@ -30,6 +30,13 @@ const font = isArabic
   : '/fonts/DMSans-Regular.ttf';
 const locale = isArabic ? 'ar' : 'en_US';
 const alternateLocale = isArabic ? 'en_US' : 'ar';
+// hreflang must list every language version, this page included, with
+// x-default pointing at the English one.
+const enPath = isArabic ? alternatePath : Astro.url.pathname;
+const arPath = isArabic ? Astro.url.pathname : alternatePath;
+const ogImageAlt = isArabic
+  ? 'منادي | مواقيت الصلاة، دون اتصال وبخصوصية'
+  : 'Munadi | Prayer times, offline and private';
 // Paste the token from Google Search Console's HTML-tag verification method.
 // Set GOOGLE_SITE_VERIFICATION in Vercel; leave it unset to omit the tag.
 const googleSiteVerification = import.meta.env.GOOGLE_SITE_VERIFICATION;
@@ -67,10 +74,7 @@ const googleSiteVerification = import.meta.env.GOOGLE_SITE_VERIFICATION;
     <meta property="og:image" content={ogUrl} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta
-      property="og:image:alt"
-      content="Munadi | Prayer times, offline and private"
-    />
+    <meta property="og:image:alt" content={ogImageAlt} />
     <meta property="og:locale" content={locale} />
     <meta property="og:locale:alternate" content={alternateLocale} />
 
@@ -78,16 +82,14 @@ const googleSiteVerification = import.meta.env.GOOGLE_SITE_VERIFICATION;
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogUrl} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
 
     {
       alternatePath ? (
         <>
-          <link
-            rel="alternate"
-            hreflang={isArabic ? 'en' : 'ar'}
-            href={new URL(alternatePath, site)}
-          />
-          <link rel="alternate" hreflang="x-default" href={new URL('/', site)} />
+          <link rel="alternate" hreflang="en" href={new URL(enPath!, site)} />
+          <link rel="alternate" hreflang="ar" href={new URL(arPath!, site)} />
+          <link rel="alternate" hreflang="x-default" href={new URL(enPath!, site)} />
         </>
       ) : null
     }
@@ -110,6 +112,7 @@ const googleSiteVerification = import.meta.env.GOOGLE_SITE_VERIFICATION;
         />
       ) : null
     }
+    <slot name="head" />
   </head>
   <body>
     <a class="skip-link" href="#main">

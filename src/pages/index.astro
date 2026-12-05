@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import AppSchema from '../components/AppSchema.astro';
 import Landing from '../components/Landing.astro';
 import { content } from '../data/content';
 import { getLatestRelease } from '../lib/release';
@@ -16,5 +17,6 @@ const release = await getLatestRelease();
   alternatePath="/ar/"
   preloadImage={homeLight.src}
 >
+  <AppSchema slot="head" lang="en" release={release} />
   <Landing lang="en" release={release} />
 </Base>
