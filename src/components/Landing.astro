@@ -239,6 +239,41 @@ const otherHome = (isAr ? homeLight : homeAr).src;
     </div>
   </section>
 
+  <section class="section" id="faq">
+    <div class="container faq-grid">
+      <div class="section-head">
+        <p class="eyebrow">{t.faq.eyebrow}</p>
+        <h2 class="section-title">{t.faq.title}</h2>
+      </div>
+      <div class="faq-list">
+        {
+          t.faq.items.map((item) => (
+            <details class="faq-item">
+              <summary>
+                <span>{item.q}</span>
+                <span class="faq-toggle" aria-hidden="true" />
+              </summary>
+              <p>
+                {item.a}
+                {item.link ? (
+                  <>
+                    {' '}
+                    <a
+                      href={item.link.href}
+                      rel={item.link.href.startsWith('http') ? 'noopener' : undefined}
+                    >
+                      {item.link.label}
+                    </a>
+                  </>
+                ) : null}
+              </p>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="support">
     <div class="container">
       <div class="support-card">
