@@ -247,7 +247,7 @@ export const content: Record<Lang, LandingContent> = {
       button: 'Support on Ko-fi',
     },
     footer: {
-      tagline: 'A simple, private prayer-times app. It began in Qatar.',
+      tagline: 'A simple prayer times app. Developed in Qatar.',
       productTitle: 'Product',
       trustTitle: 'Trust',
       moreTitle: 'More',
@@ -411,7 +411,7 @@ export const content: Record<Lang, LandingContent> = {
       button: 'ادعم عبر Ko-fi',
     },
     footer: {
-      tagline: 'تطبيق مواقيت صلاة بسيط وخاص. بدأ في قطر.',
+      tagline: 'تطبيق مواقيت صلاة بسيط. طُوِّر في قطر.',
       productTitle: 'المنتج',
       trustTitle: 'الثقة',
       moreTitle: 'المزيد',
