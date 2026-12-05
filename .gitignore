@@ -4,3 +4,6 @@ dist/
 .vercel/
 .DS_Store
 *.log
+
+# Claude desktop app preview config (local only)
+.claude/launch.json
