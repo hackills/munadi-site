@@ -479,30 +479,34 @@ summary {
   min-height: 620px;
 }
 
+/* The arch stands behind the gap between the two phones and rises above
+   them, so its dome reads as a mihrab arch instead of hiding behind the
+   screens. */
 .hero-arch {
   position: absolute;
-  inset-block-start: 6px;
-  inset-inline-end: -5%;
+  inset-block: -84px 6%;
+  inset-inline-start: 22%;
   z-index: -1;
-  width: 89%;
-  height: 88%;
+  width: 71%;
   overflow: hidden;
   border-radius: 999px 999px 44px 44px;
+  /* A soft sage arch, close in tone to the light app screenshots, so it
+     frames the phones instead of showing as dark slivers around them. */
   background:
     radial-gradient(
-      120% 90% at 77% 5%,
-      rgba(255, 255, 255, 0.13),
-      transparent 54%
+      90% 60% at 50% 100%,
+      rgba(255, 253, 248, 0.55),
+      transparent 70%
     ),
-    linear-gradient(160deg, #2d6a50 0%, #1d523d 56%, #123c2c 100%);
-  box-shadow: 0 44px 90px rgba(14, 50, 35, 0.28);
+    linear-gradient(180deg, #bcd4c0 0%, #cadfcc 45%, #d9e7d9 100%);
+  box-shadow: 0 40px 80px rgba(14, 50, 35, 0.1);
 }
 
 .hero-arch::before {
   content: '';
   position: absolute;
   inset: 22px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(216, 166, 87, 0.45);
   border-radius: inherit;
 }
 
@@ -516,8 +520,8 @@ summary {
   border-radius: 999px 999px 0 0;
   background: linear-gradient(
     180deg,
-    rgba(255, 255, 255, 0.08),
-    rgba(255, 255, 255, 0)
+    rgba(255, 253, 248, 0.45),
+    rgba(255, 253, 248, 0)
   );
 }
 
@@ -1756,6 +1760,7 @@ html[lang='ar'] .footer-bottom {
   }
 
   .hero-arch {
+    inset-block: 6px 12%;
     inset-inline: 9%;
     width: 82%;
   }
