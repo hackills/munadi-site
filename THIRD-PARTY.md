@@ -4,6 +4,9 @@ The Munadi website includes the following third-party assets.
 
 ## Fonts
 
+Both fonts are served as WOFF2, subset to the Latin and Arabic Unicode
+ranges the site uses. The glyphs themselves are unchanged.
+
 ### DM Sans
 
 Copyright 2014 The DM Sans Project Authors

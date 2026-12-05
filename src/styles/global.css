@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'DM Sans';
-  src: url('/fonts/DMSans-Regular.ttf') format('truetype');
+  src: url('/fonts/DMSans-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: 'DM Sans';
-  src: url('/fonts/DMSans-Medium.ttf') format('truetype');
+  src: url('/fonts/DMSans-Medium.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: 'DM Sans';
-  src: url('/fonts/DMSans-SemiBold.ttf') format('truetype');
+  src: url('/fonts/DMSans-SemiBold.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -24,7 +24,7 @@
 
 @font-face {
   font-family: 'DM Sans';
-  src: url('/fonts/DMSans-Bold.ttf') format('truetype');
+  src: url('/fonts/DMSans-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -32,7 +32,7 @@
 
 @font-face {
   font-family: 'Noto Sans Arabic';
-  src: url('/fonts/NotoSansArabic-Regular.ttf') format('truetype');
+  src: url('/fonts/NotoSansArabic-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -40,7 +40,7 @@
 
 @font-face {
   font-family: 'Noto Sans Arabic';
-  src: url('/fonts/NotoSansArabic-Bold.ttf') format('truetype');
+  src: url('/fonts/NotoSansArabic-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -1526,43 +1526,20 @@ html[dir='rtl'] .text-link:hover svg {
 
 /* Motion */
 
-@keyframes rise {
+/* The hero copy is not animated: it is the first thing people read and the
+   largest paint on the page, so it shows at once. Only the phones settle
+   into place, and they stay fully opaque while they do. */
+@keyframes settle {
   from {
-    opacity: 0;
-    transform: translateY(18px);
+    transform: translateY(14px);
   }
   to {
-    opacity: 1;
     transform: translateY(0);
   }
 }
 
-.hero-copy .eyebrow,
-.hero-copy h1,
-.hero-copy .hero-lede,
-.hero-copy .hero-actions,
-.hero-copy .hero-trust {
-  animation: rise 0.72s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-
-.hero-copy h1 {
-  animation-delay: 0.05s;
-}
-
-.hero-copy .hero-lede {
-  animation-delay: 0.1s;
-}
-
-.hero-copy .hero-actions {
-  animation-delay: 0.16s;
-}
-
-.hero-copy .hero-trust {
-  animation-delay: 0.22s;
-}
-
 .hero-stage {
-  animation: rise 0.85s 0.12s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation: settle 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {

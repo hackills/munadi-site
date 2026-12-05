@@ -26,8 +26,8 @@ const canonical = new URL(Astro.url.pathname, site);
 const ogUrl = new URL(ogImage, site);
 const isArabic = lang === 'ar';
 const font = isArabic
-  ? '/fonts/NotoSansArabic-Regular.ttf'
-  : '/fonts/DMSans-Regular.ttf';
+  ? '/fonts/NotoSansArabic-Regular.woff2'
+  : '/fonts/DMSans-Regular.woff2';
 const locale = isArabic ? 'ar' : 'en_US';
 const alternateLocale = isArabic ? 'en_US' : 'ar';
 // hreflang must list every language version, this page included, with
@@ -98,7 +98,7 @@ const googleSiteVerification = import.meta.env.GOOGLE_SITE_VERIFICATION;
       rel="preload"
       href={font}
       as="font"
-      type="font/ttf"
+      type="font/woff2"
       crossorigin="anonymous"
     />
     {
