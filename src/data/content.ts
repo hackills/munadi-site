@@ -99,7 +99,7 @@ export const content: Record<Lang, LandingContent> = {
     meta: {
       title: 'Munadi | Prayer times, offline and private',
       description:
-        'A simple, beautiful, private prayer-times app that began in Qatar and has since expanded across the Gulf, Egypt, Türkiye, Indonesia and more: offline timings, iqamah, qibla, adhan and widget. No ads or trackers.',
+        'A simple, beautiful, private prayer-times app that began in Qatar and has since expanded across the Gulf, Egypt, Türkiye, Indonesia and more: offline timings, iqamah, qibla, adhan and widget. No ads, and we don’t track you.',
     },
     brand: 'Munadi',
     nav: {
@@ -115,11 +115,11 @@ export const content: Record<Lang, LandingContent> = {
       eyebrow: 'Began in Qatar · now across the Gulf, North Africa and beyond · offline',
       title: 'Prayer times.',
       titleAccent: 'Offline and private.',
-      body: 'Simple and lightweight, beautifully designed, and privacy-focused by default: accurate offline prayer times that began in Qatar and have since expanded across the Gulf, Egypt, Türkiye, Indonesia and more, with iqamah, qibla, adhan and widget all in one. Available in Arabic, English and Urdu, with no ads and no trackers.',
+      body: 'Simple and lightweight, beautifully designed, and privacy-focused by default: accurate offline prayer times that began in Qatar and have since expanded across the Gulf, Egypt, Türkiye, Indonesia and more, with iqamah, qibla, adhan and widget all in one. Available in Arabic, English and Urdu, with no ads, and we don’t track you.',
       primary: 'Download for Android',
       secondary: 'See what’s inside',
       badge: 'Private by default',
-      trust: ['No ads', 'No trackers', 'Android 8+'],
+      trust: ['No ads', 'We don’t track you', 'Android 8+'],
     },
     strip: [
       'Qatar Calendar House',
@@ -187,7 +187,7 @@ export const content: Record<Lang, LandingContent> = {
         {
           icon: 'shield',
           title: 'Private by design',
-          body: 'No accounts, ads, analytics, or trackers. Your settings and location stay on your device.',
+          body: 'No accounts, no ads, and we don’t track you. Your settings and location stay on your device.',
         },
       ],
     },
@@ -219,7 +219,7 @@ export const content: Record<Lang, LandingContent> = {
     download: {
       eyebrow: 'Download',
       title: 'Take the quiet with you.',
-      body: 'The latest signed APK, direct from GitHub. Free, ad-free, and tracker-free, with update checks you control and settings that move with you.',
+      body: 'The latest signed APK, direct from GitHub. Free, no ads, and we don’t track you, with update checks you control and settings that move with you.',
       button: 'Download latest APK',
       notes: 'Release notes & checksum',
       versionLabel: 'Version',
@@ -232,12 +232,12 @@ export const content: Record<Lang, LandingContent> = {
     privacy: {
       eyebrow: 'Privacy',
       title: 'Your data stays yours.',
-      body: 'No accounts. No analytics. No tracking. Approximate location is used for the qibla compass, place name and prayer-time area, precise location is asked for only by the Qatar mosque finder, times outside Qatar are calculated on your device, and your settings stay on your device.',
+      body: 'No accounts. No ads. We don’t track you. Approximate location is used for the qibla compass, place name and prayer-time area, precise location is asked for only by the Qatar mosque finder, times outside Qatar are calculated on your device, and your settings stay on your device.',
       link: 'Read the privacy policy',
       stats: [
         { value: '0', label: 'accounts' },
         { value: '0', label: 'ads' },
-        { value: '0', label: 'trackers' },
+        { value: '0', label: 'data sent to us' },
       ],
     },
     support: {
@@ -262,7 +262,7 @@ export const content: Record<Lang, LandingContent> = {
     meta: {
       title: 'منادي | مواقيت الصلاة، دون اتصال وبخصوصية',
       description:
-        'تطبيق بسيط وجميل وخاص لمواقيت الصلاة، بدأ في قطر ثم توسّع في الخليج ومصر وتركيا وإندونيسيا ودول أخرى: مواقيت دون اتصال، والإقامة والقبلة والأذان والودجة بالعربية والإنجليزية والأردية. بلا إعلانات أو متتبعات.',
+        'تطبيق بسيط وجميل وخاص لمواقيت الصلاة، بدأ في قطر ثم توسّع في الخليج ومصر وتركيا وإندونيسيا ودول أخرى: مواقيت دون اتصال، والإقامة والقبلة والأذان والودجة بالعربية والإنجليزية والأردية. بلا إعلانات، ولا نتتبعك.',
     },
     brand: 'منادي',
     nav: {
@@ -278,11 +278,11 @@ export const content: Record<Lang, LandingContent> = {
       eyebrow: 'بدأ في قطر · الآن في الخليج وشمال إفريقيا وما بعدها · دون اتصال',
       title: 'مواقيت الصلاة.',
       titleAccent: 'دون اتصال، وبخصوصية.',
-      body: 'بسيط وخفيف، مصمم بعناية، والخصوصية أساسه: مواقيت دقيقة دون اتصال، بدأت في قطر ثم توسّعت في الخليج ومصر وتركيا وإندونيسيا ودول أخرى، مع الإقامة والقبلة والأذان والودجة، كل ذلك في تطبيق واحد، بالعربية والإنجليزية والأردية، بلا إعلانات أو متتبعات.',
+      body: 'بسيط وخفيف، مصمم بعناية، والخصوصية أساسه: مواقيت دقيقة دون اتصال، بدأت في قطر ثم توسّعت في الخليج ومصر وتركيا وإندونيسيا ودول أخرى، مع الإقامة والقبلة والأذان والودجة، كل ذلك في تطبيق واحد، بالعربية والإنجليزية والأردية، بلا إعلانات، ولا نتتبعك.',
       primary: 'حمّل لأندرويد',
       secondary: 'اكتشف التطبيق',
       badge: 'الخصوصية أساس التصميم',
-      trust: ['بلا إعلانات', 'بلا متتبعات', 'أندرويد 8+'],
+      trust: ['بلا إعلانات', 'لا نتتبعك', 'أندرويد 8+'],
     },
     strip: [
       'تقويم قطر الدائم',
@@ -350,7 +350,7 @@ export const content: Record<Lang, LandingContent> = {
         {
           icon: 'shield',
           title: 'الخصوصية أساس التصميم',
-          body: 'لا حسابات، لا إعلانات، لا تحليلات، ولا متتبعات. إعداداتك وموقعك يبقيان على جهازك.',
+          body: 'لا حسابات، ولا إعلانات، ولا نتتبعك. إعداداتك وموقعك يبقيان على جهازك.',
         },
       ],
     },
@@ -383,7 +383,7 @@ export const content: Record<Lang, LandingContent> = {
     download: {
       eyebrow: 'تحميل',
       title: 'خذ الهدوء معك.',
-      body: 'أحدث إصدار موقّع مباشرة من GitHub. مجاني، بلا إعلانات، وبلا متتبعات، مع تحقق من التحديثات تتحكم فيه، وإعداداتك تنتقل معك.',
+      body: 'أحدث إصدار موقّع مباشرة من GitHub. مجاني، بلا إعلانات، ولا نتتبعك، مع تحقق من التحديثات تتحكم فيه، وإعداداتك تنتقل معك.',
       button: 'حمّل أحدث إصدار',
       notes: 'ملاحظات الإصدار والبصمة',
       versionLabel: 'الإصدار',
@@ -396,12 +396,12 @@ export const content: Record<Lang, LandingContent> = {
     privacy: {
       eyebrow: 'الخصوصية',
       title: 'بياناتك تبقى لك.',
-      body: 'لا حسابات. لا تحليلات. لا تتبعات. يُستخدم الموقع التقريبي لبوصلة القبلة واسم المكان ومنطقة مواقيت الصلاة، ولا يُطلب الموقع الدقيق إلا في باحث المساجد بقطر، وتُحسب المواقيت خارج قطر على جهازك، وتبقى إعداداتك على جهازك.',
+      body: 'لا حسابات. لا إعلانات. لا نتتبعك. يُستخدم الموقع التقريبي لبوصلة القبلة واسم المكان ومنطقة مواقيت الصلاة، ولا يُطلب الموقع الدقيق إلا في باحث المساجد بقطر، وتُحسب المواقيت خارج قطر على جهازك، وتبقى إعداداتك على جهازك.',
       link: 'اقرأ سياسة الخصوصية',
       stats: [
         { value: '0', label: 'حسابات' },
         { value: '0', label: 'إعلانات' },
-        { value: '0', label: 'متتبعات' },
+        { value: '0', label: 'بيانات تُرسل إلينا' },
       ],
     },
     support: {
